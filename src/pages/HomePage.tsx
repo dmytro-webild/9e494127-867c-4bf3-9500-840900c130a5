@@ -123,7 +123,7 @@ export default function HomePage() {
             },
             {
               name: "Signature Latte",
-              price: "$4.50",
+              price: "",
               imageSrc: "https://img.b2bpic.net/free-photo/pouring-coffee-mug-close-up_23-2148937303.jpg",
               imageAlt: "Pouring coffee in mug close up"
             },
