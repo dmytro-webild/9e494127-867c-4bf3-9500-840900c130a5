@@ -141,7 +141,7 @@ export default function HomePage() {
             },
             {
               name: "Fresh Croissant",
-              price: "$3.00",
+              price: "",
               imageSrc: "https://img.b2bpic.net/free-photo/delicious-breakfast-with-coffee-orange-juice-waffles-croissants-jam-nut-paste-light-top-view_114579-4947.jpg",
               imageAlt: "waffles and croissants on plate"
             },
