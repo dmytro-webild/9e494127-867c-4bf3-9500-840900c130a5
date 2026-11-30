@@ -135,7 +135,7 @@ export default function HomePage() {
             },
             {
               name: "Chocolate Cake",
-              price: "$5.00",
+              price: "",
               imageSrc: "https://img.b2bpic.net/free-photo/slice-chocolate-cake-wooden-board_114579-17213.jpg",
               imageAlt: "slice of chocolate cake on board"
             },
