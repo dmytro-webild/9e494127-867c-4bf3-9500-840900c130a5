@@ -153,7 +153,7 @@ export default function HomePage() {
             },
             {
               name: "Iced Mocha",
-              price: "$4.75",
+              price: "",
               imageSrc: "https://img.b2bpic.net/free-photo/double-espresso-coffee-mug-with-cinnamon-sticks-coffee-beans-wooden-board_181624-59221.jpg",
               imageAlt: "Double espresso coffee mug with cinnamon sticks and coffee beans on a wooden board"
             }
