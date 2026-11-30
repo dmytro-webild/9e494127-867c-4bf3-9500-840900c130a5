@@ -129,7 +129,7 @@ export default function HomePage() {
             },
             {
               name: "Cold Brew",
-              price: "$4.00",
+              price: "",
               imageSrc: "https://img.b2bpic.net/free-photo/four-glasses-with-liqueur-put-line_181624-8994.jpg",
               imageAlt: "Four glasses with liqueur put in a line"
             },
