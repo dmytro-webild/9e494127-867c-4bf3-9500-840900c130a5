@@ -147,7 +147,7 @@ export default function HomePage() {
             },
             {
               name: "Blueberry Muffin",
-              price: "$3.50",
+              price: "",
               imageSrc: "https://img.b2bpic.net/free-photo/top-view-cupcakes-with-sour-cherries-hot-americano_140725-32854.jpg",
               imageAlt: "cupcakes with cherries and coffee"
             },
