@@ -117,7 +117,7 @@ export default function HomePage() {
           items={[
             {
               name: "Americano",
-              price: "$3.50",
+              price: "",
               imageSrc: "https://img.b2bpic.net/free-photo/white-coffee-cup_74190-1482.jpg",
               imageAlt: "White coffee cup"
             },
